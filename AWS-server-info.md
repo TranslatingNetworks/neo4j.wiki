@@ -1,4 +1,4 @@
-The server is ec2-54-153-13-115.us-west-1.compute.amazonaws.com. It runs Amazon Linux. Its specs are very minimal (1 vCPU, 2 GB vRAM) at the moment, but it can be upgraded as necessary (neo4j system requirements [here](http://neo4j.com/docs/operations-manual/current/installation/requirements/)).
+The server is **ec2-54-153-13-115.us-west-1.compute.amazonaws.com**. It runs Amazon Linux. Its specs are very minimal (1 vCPU, 2 GB vRAM) at the moment, but it can be upgraded as necessary (neo4j system requirements [here](http://neo4j.com/docs/operations-manual/current/installation/requirements/)).
 
 To log in with sudo priviliges via SSH (ask [broadwell](https://github.com/broadwell) for the .pem file):
 
